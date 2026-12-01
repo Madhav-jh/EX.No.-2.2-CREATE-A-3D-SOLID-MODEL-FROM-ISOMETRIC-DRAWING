@@ -9,7 +9,6 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 1. Autodesk fusion 360
 2. Windows 10
 3. 16 GB of RAM (integrated graphics recommend 1 GB or more)
-<img width="611" height="418" alt="Screenshot 2026-12-01 125358" src="https://github.com/user-attachments/assets/b7ac4721-ab81-4f9d-9908-9e70de721de5" />
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload
 
 
@@ -19,6 +18,9 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 3. From Create ® Slot ® Center-to-Center Slot, make the elongated base outline. Set its width to 36 mm (R18 at
 each rounded end) and keep 56 mm between the end centres. Then use Create ® Circle ® Center Diameter
 Circle to place a Ø16 mm circle at the centre of each rounded end.
+<img width="611" height="418" alt="Screenshot 2026-12-01 125358" src="https://github.com/user-attachments/assets/f82edce4-27dc-4add-811f-3a0a5cd02aa2" />
+4. Finish the sketch and start Create ® Extrude. Select only the slot-shaped region, leaving both circular regions
+unselected so they remain as holes. Extrude the base upward by 8 mm and confirm with OK.
 <img width="597" height="501" alt="Screenshot 2026-12-01 125409" src="https://github.com/user-attachments/assets/01fed62f-7051-40b0-9cb0-1226a6ca9a02" />
 <img width="458" height="552" alt="Screenshot 2026-12-01 125416" src="https://github.com/user-attachments/assets/4e62467f-a53f-4de3-9865-78086e71ef9a" />
 6. Select the upper face of the base and begin another sketch. Use Create ® Two-Point Rectangle to draw a 40
